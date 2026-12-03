@@ -1,0 +1,21 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Copies are in sync
+        run: node scripts/build.mjs --check
+      - name: Helper script parses
+        run: node --check shared/scripts/krill.mjs && node shared/scripts/krill.mjs help > /dev/null
+      - name: No secrets
+        run: |
+          if git grep -nE 'sc_live_[A-Za-z0-9_-]{20,}|at_[A-Za-z0-9]{24,}|-----BEGIN [A-Z ]*PRIVATE KEY-----|0x[0-9a-fA-F]{64}' -- . ':!.github/workflows/ci.yml'; then
+            echo "Key-shaped string found"; exit 1
+          fi

@@ -1,0 +1,23 @@
+{
+  "name": "company-research",
+  "displayName": "KrillData Company Research",
+  "version": "0.1.0",
+  "description": "Company profiles, head count, SEC leadership changes, hiring velocity, building permits and lookalike account lists from open registers. Free on keyless agent-tools; KRILLDATA_API_KEY lifts the daily limit with the cost shown first.",
+  "author": {
+    "name": "OpenKrill",
+    "email": "support@openkrill.app",
+    "url": "https://data.openkrill.app/"
+  },
+  "homepage": "https://github.com/openkrill-labs/krilldata-skills",
+  "repository": "https://github.com/openkrill-labs/krilldata-skills",
+  "license": "MIT",
+  "keywords": [
+    "company-data",
+    "gtm",
+    "sales-research",
+    "hiring",
+    "sec",
+    "permits",
+    "lookalikes"
+  ]
+}

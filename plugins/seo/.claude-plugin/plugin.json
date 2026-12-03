@@ -1,0 +1,23 @@
+{
+  "name": "seo",
+  "displayName": "KrillData SEO",
+  "version": "0.1.0",
+  "description": "Audit a site's SEO and AI-search readiness, run quick page checks, compare domain authority, and find link prospects and keyword ideas. Free on keyless agent-tools; KRILLDATA_API_KEY unlocks KrillData web data with the cost shown first.",
+  "author": {
+    "name": "OpenKrill",
+    "email": "support@openkrill.app",
+    "url": "https://data.openkrill.app/"
+  },
+  "homepage": "https://github.com/openkrill-labs/krilldata-skills",
+  "repository": "https://github.com/openkrill-labs/krilldata-skills",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "site-audit",
+    "ai-search",
+    "llms-txt",
+    "domain-authority",
+    "backlinks",
+    "keywords"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "seo-audit": {
+      "type": "http",
+      "url": "https://seoaudit.openkrill.app/mcp"
+    },
+    "site-check": {
+      "type": "http",
+      "url": "https://sitecheck.openkrill.app/mcp"
+    }
+  }
+}

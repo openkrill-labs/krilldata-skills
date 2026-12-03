@@ -1,0 +1,81 @@
+{
+  "name": "krilldata-skills",
+  "owner": {
+    "name": "OpenKrill",
+    "email": "support@openkrill.app",
+    "url": "https://data.openkrill.app/"
+  },
+  "metadata": {
+    "description": "KrillData Skills: open-source agent skills for SEO, company research and social listening on KrillData and OpenKrill agent-tools.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "seo",
+      "source": "./plugins/seo",
+      "description": "Audit a site's SEO and AI-search readiness, run quick page checks, compare domain authority, and find link prospects and keyword ideas. Free on keyless agent-tools; KRILLDATA_API_KEY unlocks KrillData web data with the cost shown first.",
+      "version": "0.1.0",
+      "author": {
+        "name": "OpenKrill",
+        "email": "support@openkrill.app",
+        "url": "https://data.openkrill.app/"
+      },
+      "category": "marketing",
+      "keywords": [
+        "seo",
+        "site-audit",
+        "ai-search",
+        "llms-txt",
+        "domain-authority",
+        "backlinks",
+        "keywords"
+      ],
+      "homepage": "https://github.com/openkrill-labs/krilldata-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "company-research",
+      "source": "./plugins/company-research",
+      "description": "Company profiles, head count, SEC leadership changes, hiring velocity, building permits and lookalike account lists from open registers. Free on keyless agent-tools; KRILLDATA_API_KEY lifts the daily limit with the cost shown first.",
+      "version": "0.1.0",
+      "author": {
+        "name": "OpenKrill",
+        "email": "support@openkrill.app",
+        "url": "https://data.openkrill.app/"
+      },
+      "category": "productivity",
+      "keywords": [
+        "company-data",
+        "gtm",
+        "sales-research",
+        "hiring",
+        "sec",
+        "permits",
+        "lookalikes"
+      ],
+      "homepage": "https://github.com/openkrill-labs/krilldata-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "social-listening",
+      "source": "./plugins/social-listening",
+      "description": "Brand and topic mentions across open networks and news for free, plus TikTok, YouTube, X, Threads and more through KrillData Social, which is paid only from an x402 (USDC on Base) balance.",
+      "version": "0.1.0",
+      "author": {
+        "name": "OpenKrill",
+        "email": "support@openkrill.app",
+        "url": "https://data.openkrill.app/"
+      },
+      "category": "marketing",
+      "keywords": [
+        "social-listening",
+        "brand-monitoring",
+        "tiktok",
+        "youtube",
+        "x402"
+      ],
+      "homepage": "https://github.com/openkrill-labs/krilldata-skills",
+      "license": "MIT"
+    }
+  ]
+}

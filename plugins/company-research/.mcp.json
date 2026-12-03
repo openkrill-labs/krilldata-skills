@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "company-jobs": {
+      "type": "http",
+      "url": "https://jobs.openkrill.app/mcp"
+    },
+    "hiring-signals": {
+      "type": "http",
+      "url": "https://hiring.openkrill.app/mcp"
+    },
+    "eu-business": {
+      "type": "http",
+      "url": "https://eubusiness.openkrill.app/mcp"
+    }
+  }
+}
