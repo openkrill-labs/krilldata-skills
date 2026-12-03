@@ -37,3 +37,5 @@ Run more than one when the question spans them (for example "page not indexed": 
 - Give the exact fix: the tag to add, the redirect to change, the robots.txt line to edit.
 - Say what the tool could not see (JavaScript-rendered tags, a CDN that treats real crawlers differently).
 - Never claim a page is or is not in Google's index; these tools read the page, not Google.
+
+Paid calls: a call that costs $0.005 or less runs without asking (KRILLDATA_AUTO_APPROVE_USD, default 0.005) and its COST line still prints. Ask the user only when the helper stops with CONFIRM_NEEDED, then re-run with `--yes`.

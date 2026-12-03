@@ -1,7 +1,7 @@
 {
   "name": "seo",
   "displayName": "KrillData SEO",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Audit a site's SEO and AI-search readiness, run quick page checks, compare domain authority, and find link prospects and keyword ideas. Free on keyless agent-tools; KRILLDATA_API_KEY unlocks KrillData web data with the cost shown first.",
   "author": {
     "name": "OpenKrill",

@@ -1,7 +1,7 @@
 {
   "name": "company-research",
   "displayName": "KrillData Company Research",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Company profiles, head count, SEC leadership changes, hiring velocity, building permits and lookalike account lists from open registers. Free on keyless agent-tools; KRILLDATA_API_KEY lifts the daily limit with the cost shown first.",
   "author": {
     "name": "OpenKrill",

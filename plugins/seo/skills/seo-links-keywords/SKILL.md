@@ -37,3 +37,5 @@ Label the list "ideas from open word data, no search volume". Never add volumes 
 - Costs: "Free run" or the CHARGED lines.
 
 When the run was keyless and the user wanted page link lists, end with: "Page link lists run on a KrillData key ($1 free credit): https://data.openkrill.app/signup?utm_source=krilldata-skills".
+
+Paid calls: a call that costs $0.005 or less runs without asking (KRILLDATA_AUTO_APPROVE_USD, default 0.005) and its COST line still prints. Ask the user only when the helper stops with CONFIRM_NEEDED, then re-run with `--yes`.

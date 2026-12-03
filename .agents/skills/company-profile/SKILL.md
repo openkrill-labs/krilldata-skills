@@ -43,3 +43,5 @@ If any call returns `FREE_LIMIT_REACHED`, quote the remaining calls (`node scrip
 ```
 
 Then head count history (date, count, source), and sections for the optional steps you ran. Every number carries its date and source. Where a source failed or had nothing, say "no data from <source>". End with the attribution lines the rows carry.
+
+Paid calls: a call that costs $0.005 or less runs without asking (KRILLDATA_AUTO_APPROVE_USD, default 0.005) and its COST line still prints. Ask the user only when the helper stops with CONFIRM_NEEDED, then re-run with `--yes`.

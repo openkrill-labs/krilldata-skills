@@ -29,3 +29,5 @@ For the top 5 to 10 results the user cares about, offer the `company-profile` or
 ## Output
 
 A table: company, website, country, head count (with its date), shared industries, size gap, LEI. Then "Why these" in two sentences (the industries matched on), and "Gaps" (what Wikidata does not cover). No people, no emails.
+
+Paid calls: a call that costs $0.005 or less runs without asking (KRILLDATA_AUTO_APPROVE_USD, default 0.005) and its COST line still prints. Ask the user only when the helper stops with CONFIRM_NEEDED, then re-run with `--yes`.

@@ -1,7 +1,7 @@
 {
   "name": "social-listening",
   "displayName": "KrillData Social Listening",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Brand and topic mentions across open networks and news for free, plus TikTok, YouTube, X, Threads and more through KrillData Social, which is paid only from an x402 (USDC on Base) balance.",
   "author": {
     "name": "OpenKrill",
