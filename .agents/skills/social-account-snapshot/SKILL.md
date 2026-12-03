@@ -39,3 +39,5 @@ Read `references/costs-and-keys.md` and `references/x402-social.md` before any p
 ## Output
 
 Per account: followers (or subscribers), posts in the window, median and best engagement per post, posting rhythm, and the top 3 posts with links. When comparing accounts, one table with the same columns. Mark any field the platform did not return as "not shown". Finish with the CHARGED lines and the sources skipped.
+
+Paid calls: a call that costs $0.005 or less runs without asking (KRILLDATA_AUTO_APPROVE_USD, default 0.005) and its COST line still prints. Ask the user only when the helper stops with CONFIRM_NEEDED, then re-run with `--yes`.

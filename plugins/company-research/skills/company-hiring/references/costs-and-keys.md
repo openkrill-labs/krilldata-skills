@@ -37,7 +37,7 @@ node scripts/krill.mjs social <path> name=value ...             # keyed social c
 node scripts/krill.mjs balance                                  # general and social balances
 ```
 
-Add `--yes` to a paid command only after the user has seen its `COST:` line and agreed. `KRILLDATA_AUTO_APPROVE_USD` (default 0) lets a user pre-approve any single call at or under that many dollars; the cost line still prints.
+Add `--yes` to a paid command only after the user has seen its `COST:` line and agreed. `KRILLDATA_AUTO_APPROVE_USD` (default 0.005) runs any single call that costs at or under that many dollars without `--yes`; the cost line still prints first and the `APPROVED:` line says why it ran. Calls above it, and every call when the user sets the variable to 0, still need `--yes` after the user has seen the cost.
 
 Exit codes and what to do:
 

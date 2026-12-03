@@ -2,7 +2,7 @@
 
 Agent skills for SEO, company research and social listening, built on [KrillData](https://data.openkrill.app/) and OpenKrill's free agent-tools MCP servers. They work in Claude Code, Claude.ai, Codex, Antigravity and any client that reads the [Agent Skills](https://agentskills.io/) format.
 
-Every skill runs **free first** on keyless tools. A `KRILLDATA_API_KEY` unlocks paid data, and before any paid call the skill reads the live price and shows it to you, then waits for your yes.
+Every skill runs **free first** on keyless tools. A `KRILLDATA_API_KEY` unlocks paid data, and before any paid call the skill reads the live price and shows it to you, then waits for your yes, except for calls of half a cent ($0.005) or less, which run right after the cost is printed (change this with `KRILLDATA_AUTO_APPROVE_USD`).
 
 **Get a key with $1 free credit:** https://data.openkrill.app/signup?utm_source=krilldata-skills
 
@@ -30,7 +30,7 @@ The TikTok, YouTube, X, Threads, Instagram, Pinterest, Twitch, Kick, Snapchat, B
 
 - **Free:** agent-tools MCP servers answer keyless, about 100 calls a day per network.
 - **Paid:** each call draws its own live price from your KrillData balance. Prices come from `https://api.openkrill.app/v1/prices` and `https://data.openkrill.app/v1/utility/endpoints` at run time; nothing is hard-coded in this repo. Cache hits, empty answers and failed calls cost $0.
-- **Up front:** a skill prints a `COST:` line for each paid call (and a `TOTAL:` for a plan) and only spends after you agree. To skip the question for tiny calls, set `KRILLDATA_AUTO_APPROVE_USD=0.01` (any single call at or under $0.01 runs after its cost line prints).
+- **Up front:** a skill prints a `COST:` line for each paid call (and a `TOTAL:` for a plan) and only spends after you agree, except for tiny calls: any single call at or under half a cent ($0.005, `KRILLDATA_AUTO_APPROVE_USD`, the default) runs right after its cost line prints. Set `KRILLDATA_AUTO_APPROVE_USD=0` to be asked before every paid call, or a higher number to approve bigger calls.
 
 Details: [`shared/references/costs-and-keys.md`](shared/references/costs-and-keys.md).
 

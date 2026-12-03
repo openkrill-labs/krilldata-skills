@@ -31,3 +31,5 @@ The same data is on KrillData REST as `agent-tools/domains.authority.list` (`q=<
 A table sorted by authority score: domain, score, referring domains, Majestic rank, OpenPageRank, Common Crawl rank. Then two or three sentences on the gap between the user's domain and the leaders. Finish with the attribution line from `source.attribution`.
 
 Do not turn these numbers into traffic or ranking predictions.
+
+Paid calls: a call that costs $0.005 or less runs without asking (KRILLDATA_AUTO_APPROVE_USD, default 0.005) and its COST line still prints. Ask the user only when the helper stops with CONFIRM_NEEDED, then re-run with `--yes`.

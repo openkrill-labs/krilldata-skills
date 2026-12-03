@@ -29,3 +29,5 @@ Read `references/costs-and-keys.md` before any paid step. Commands run from this
 - Recent large jobs (highest job value in the last 24 months) called out as possible signals, labelled as your reading.
 - Property record fields when run: parcel, use, year built, building area, assessed value with its tax year (state that assessed value is not market value).
 - Attribution per city from `source.attribution`.
+
+Paid calls: a call that costs $0.005 or less runs without asking (KRILLDATA_AUTO_APPROVE_USD, default 0.005) and its COST line still prints. Ask the user only when the helper stops with CONFIRM_NEEDED, then re-run with `--yes`.

@@ -25,3 +25,5 @@ Read `references/costs-and-keys.md` before any paid step. Commands run from this
 A table, newest first: date, action (appointed or departed), person, role, and the filing link. Under it, quote the filed sentence for the two or three most important changes (CEO, CFO, board chair). If the window had no filings, say "No Item 5.02 filings since <date>".
 
 Compensation and biographies are not in the data; do not add them from memory.
+
+Paid calls: a call that costs $0.005 or less runs without asking (KRILLDATA_AUTO_APPROVE_USD, default 0.005) and its COST line still prints. Ask the user only when the helper stops with CONFIRM_NEEDED, then re-run with `--yes`.

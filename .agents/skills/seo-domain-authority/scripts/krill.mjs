@@ -28,7 +28,9 @@ const DATA_COLLECTIONS = {
 };
 
 const KEY = (process.env.KRILLDATA_API_KEY || "").trim();
-const AUTO_USD = Number(process.env.KRILLDATA_AUTO_APPROVE_USD || 0);
+const DEFAULT_AUTO_APPROVE_USD = 0.005;
+const AUTO_ENV = (process.env.KRILLDATA_AUTO_APPROVE_USD ?? "").trim();
+const AUTO_USD = AUTO_ENV === "" || Number.isNaN(Number(AUTO_ENV)) ? DEFAULT_AUTO_APPROVE_USD : Math.max(0, Number(AUTO_ENV));
 
 const HELP = `krill.mjs - KrillData Skills helper
 
@@ -50,8 +52,9 @@ Paid (needs KRILLDATA_API_KEY; the price is read live and printed first):
       Show your KrillData balances (general and social).
 
 --yes approves one paid call after you have shown its cost to the user.
-KRILLDATA_AUTO_APPROVE_USD=0.01 approves any single call at or under that price
-(the cost line is still printed first). Default 0: every paid call needs --yes.
+KRILLDATA_AUTO_APPROVE_USD sets the most a single call may cost to run without --yes
+(the cost line is still printed first). Default 0.005 (half a cent); set it to 0 so
+every paid call needs --yes.
 
 Get a key with $1 free credit: ${SIGNUP}`;
 
@@ -180,7 +183,7 @@ async function gate(label, p, yes, bucket) {
       fail(5, `LOW_BALANCE: this call can cost up to ${usd(p.maxMicro)}. Top up at ${DATA}/dashboard#top-up`);
     }
   }
-  if (yes || (AUTO_USD > 0 && p.maxMicro <= AUTO_USD * 1e6)) {
+  if (yes || (AUTO_USD > 0 && p.maxMicro <= Math.round(AUTO_USD * 1e6))) {
     out(yes ? "APPROVED: --yes" : `APPROVED: under KRILLDATA_AUTO_APPROVE_USD=${AUTO_USD}`);
     return;
   }
