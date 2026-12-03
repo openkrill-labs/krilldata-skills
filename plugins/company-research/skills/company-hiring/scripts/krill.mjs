@@ -221,11 +221,13 @@ async function cmdCall(rest, flags) {
     fail(1, `BAD_JSON: ${json}`);
   }
   const paid = flags.has("--paid");
+  let before = null;
   if (paid) {
     if (!KEY) fail(2, `NO_KEY: --paid needs KRILLDATA_API_KEY. Get one with $1 free credit at ${SIGNUP}`);
     const p = await priceMcp(server, tool);
     if (!p) fail(1, `UNKNOWN_TOOL: ${server}/${tool} is not in ${API}/v1/prices`);
     await gate(`${server}/${tool}`, p, flags.has("--yes"), "general");
+    before = await balances();
   } else {
     out(`FREE: ${server}/${tool} keyless (no charge; about 100 keyless calls a day per network)`);
   }
@@ -242,6 +244,10 @@ async function cmdCall(rest, flags) {
     ].join("\n"));
   }
   if (r.result?.isError) fail(3, `TOOL_ERROR: ${text.slice(0, 2000)}`);
+  if (paid && before) {
+    const after = await balances();
+    out(`CHARGED: ${usd(Math.max(0, before.general - after.general))} (balance ${usd(before.general)} -> ${usd(after.general)})`);
+  }
   out(text);
 }
 
